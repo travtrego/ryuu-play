@@ -1,4 +1,5 @@
 import { Card } from '@ptcg/common';
+import { VictiniSSP } from './victini';
 import { LisiasAppeal } from './lisias-appeal';
 import { GravityMountain } from './gravity-mountain';
 import { Cyrano } from './cyrano';
@@ -19,4 +20,5 @@ export const setSurgingSparks: Card[] = [
   new LisiasAppeal(),
   new MiracleHeadset(),
   new DuskBall(),
+  new VictiniSSP(),
 ];

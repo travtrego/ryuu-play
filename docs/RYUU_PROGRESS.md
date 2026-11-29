@@ -120,23 +120,27 @@ owner handed from the GPT lane to Claude. Issue #2's lane split is retired.
   entry below), 27 of 27 cards. **Iron Thorns (26th) was skipped**: its
   newest list (theotheo95, 8th, Team Corna Weekly, 23 Nov 2026, on
   dittobase.com) plays 4 Legendary Pyroduct (DLR split Stadium).
-- **Next: deck 26.** dittobase.com/tcg/decks/meta (Delta Reign, 6-26 Nov
-  2026, read 2026-11-28) archetypes not yet in RyuuPlay, by share: Mega
-  Rayquaza 8.37% and Crustle 2.35% (blocked: DLR split Stadiums), Iron
-  Thorns 0.91% (blocked: Legendary Pyroduct), **Ethan's Typhlosion 0.81%
-  (28th)**, Toucannon 0.78%, Igglybuff 0.69%, Ogerpon Meganium Arboliva
-  0.67%, Mega Starmie 0.64%. Try Ethan's Typhlosion next: a current list was
-  read 2026-11-28 (Yasmin Kiss, 82nd of 2646 at LAIC 2026-27 São Paulo, 20
-  Nov 2026, limitlesstcg.com/decks/list/31415, the newest on
-  limitlesstcg.com/cards/en/DRI/34/decklists). It needs Ethan's Cyndaquil /
-  Quilava / Typhlosion DRI 32-34, Ethan's Adventure DRI 165, Sacred Ash DRI
-  168, Victini SSP 21, Shaymin DRI 10 (in), Kieran TWM 154, Lana's Aid TWM
-  155, Secret Box TWM 163, Redeemable Ticket JTG 156, Blowtorch PFL 86, Brave
-  Bangle WHT 80 and others; run meta-audit on it first. Lists: the
-  limitlesstcg.com/cards/<SET>/<n>/decklists page of the deck's main card
-  (it shows no dates; the decklist page's tournament link does).
-  limitlesstcg.com, dittobase.com, serebii.net and tcgcollector.com card
-  pages worked on 2026-11-28; pokemoncard.io did not (client error).
+- **Deck 26, Ethan's Typhlosion — done end-to-end** (2026-11-29, first
+  entry below), 28 of 28 cards. `isEthansPokemon` (name starts with
+  "Ethan's") is in `set-destined-rivals/ethan-utils.ts`.
+- **Next: deck 27.** dittobase.com/tcg/decks/meta (Delta Reign, 6-28 Nov
+  2026, 240 events, read 2026-11-29) archetypes not yet in RyuuPlay, by
+  share: Mega Rayquaza 8.34% and Crustle 2.34% (blocked: DLR split
+  Stadiums), Iron Thorns 0.87% (blocked: Legendary Pyroduct), **Toucannon
+  0.79% (29th)**, Igglybuff 0.70%, Ogerpon Meganium Arboliva 0.65%, Mega
+  Starmie 0.63%, Beedrill 0.61%, Manectric Eelektrik 0.56%. Try Toucannon
+  next: find its newest list on the limitlesstcg.com/cards/<SET>/<n>/decklists
+  page of its main card, and run meta-audit on it first. Rayquaza / Crustle /
+  Iron Thorns stay blocked until someone can verify the DLR split Stadiums.
+  The web-fetch helper worked on 2026-11-29 (limitlesstcg.com deck and card
+  pages, www.dittobase.com, pkmncards.com, serebii.net, bulbapedia, scrydex,
+  cardcodex). It refuses URLs that did not come from this run's web search
+  or a page it already read (the non-www dittobase.com URL and a decklist
+  URL copied from this file were refused until a search or a read page
+  returned them).
+- **Housekeeping:** branch `claude/ryuu-access-check` exists on GitHub (made
+  by the 2026-11-29 setup dry-run check, which created it); deleting it was
+  refused by this run's permissions. The owner can delete it.
 - **Bot weakness with Talonflame Dusknoir:** 12 of 20 seeded mirrors ended
   by deck-out (Mega Kangaskhan ex's Run Errand draws 2 every turn it is
   Active, and Talon Hunt takes 2 more). Same family as priority 2(b).
@@ -297,6 +301,63 @@ game** with the Tips panel; a recap is piece 4.
   `claude/pokemon-tcg-ai-trainer-3m3qqe` (2026-09-29). Leave it alone.
 
 ---
+
+## 2026-11-29 (1) — Ethan's Typhlosion end-to-end (deck 26)
+
+Branch `claude/ryuu-2026-11-29-ethans-typhlosion`.
+
+- **Meta check:** www.dittobase.com/tcg/decks/meta (Delta Reign, 6-28 Nov
+  2026, 240 events, 13,514 entries, read 2026-11-29). Ethan's Typhlosion is
+  0.86% (27th); the archetypes above it not yet in RyuuPlay (Mega Rayquaza,
+  Crustle, Iron Thorns) are still blocked on DLR split Stadiums. List: Yasmin
+  Kiss, 82nd at LAIC 2026-27 São Paulo, 20 Nov 2026
+  (limitlesstcg.com/decks/list/31415), the newest on
+  limitlesstcg.com/cards/en/DRI/34/decklists. Stored in
+  `data/meta-decks/online-2026-ethans-typhlosion.json`.
+- **New cards (7), each with specs:** Ethan's Cyndaquil DRI 32 (70 HP; Ember
+  R 30, discard an Energy from this Pokémon), Ethan's Quilava DRI 33 (100 HP;
+  Bonded by the Journey: once a turn, search the deck for an Ethan's
+  Adventure; Combustion R 40), Ethan's Typhlosion DRI 34 (Stage 2, 170 HP;
+  Buddy Blast R 40+, 60 more for each Ethan's Adventure in your discard pile;
+  Steam Artillery RRC 160), Ethan's Adventure DRI 165 (Supporter: up to 3 in
+  any combination of Ethan's Pokémon and Basic R Energy from the deck),
+  Victini SSP 21 (70 HP; Victory Cheer: attacks by your Evolution R Pokémon do
+  10 more to the opponent's Active, before Weakness; Flare RC 30), Redeemable
+  Ticket JTG 156 (Item: Prize cards to the bottom of the deck, then as many
+  new Prizes from the top) and Blowtorch PFL 86 (Item: discard a Basic R
+  Energy from hand to discard a Tool or Special Energy from 1 of the
+  opponent's Pokémon, or a Stadium in play).
+- **No engine change.** Notes: a Supporter played this turn sits in
+  `player.supporter` until the end of turn (the current rulebook), so it does
+  not count for Buddy Blast until the next turn. Redeemable Ticket does not
+  shuffle the Prize cards before putting them under the deck: they are face
+  down and unknown to the player, so the order carries no information, and
+  an unseeded shuffle would break repeatable bot games.
+- **Verified against:** Buddy Blast's text disagreed: dittobase.com (verbatim),
+  scrydex.com and cardcodex.com (page summaries) say "60 more damage for each
+  Ethan's Adventure card in your discard pile"; serebii.net says "you may
+  discard Ethan's Adventure from your hand; if you do, 60 more". The
+  three-source reading is used; **a verbatim check on limitlesstcg.com or
+  pkmncards.com is still owed**. "Evolves from Ethan's Quilava" is on
+  cardcodex.com only (the obvious line). Cyndaquil on pkmncards.com and
+  serebii.net (agree); Quilava on limitlesstcg.com and serebii.net (agree;
+  limitlesstcg.com prints Weakness without "x2"); Ethan's Adventure on
+  limitlesstcg.com and pkmncards.com (agree); Victini on limitlesstcg.com and
+  bulbapedia (agree); Redeemable Ticket on pkmncards.com and serebii.net (same
+  effect, different wording); Blowtorch on pkmncards.com and bulbapedia
+  (agree).
+- **Deck:** `sv-ethans-typhlosion` in `MODERN_DECKS`, valid in the modern
+  Standard format (bot-bench spec), a primer, its own 6-game modern smoke
+  step, 3 seeded "Why?" mirrors and a spec that the bot uses Buddy Blast and
+  Bonded by the Journey.
+- **Bot:** 20 seeded mirrors (seeds 1-20): every game had a winner, 0
+  errors, 0 rejected actions; end reasons as reported: prizes 15, no Active
+  Pokémon 5, deck-out 1. Average 18.8 turns.
+- **Tests:** common 374, sets 3175, simple-bot 100, bot-bench 122, server
+  76; 0 failures; lint ok in all of these and play (play Karma tests and
+  `ng build` left to CI). meta-audit before: 30 decks, 753 unique cards, 730
+  implemented, 13 verify print, 10 missing; after: 31 decks, 781 / 758 / 13 /
+  10.
 
 ## 2026-11-28 (1) — Mega Greninja ex end-to-end (deck 25)
 

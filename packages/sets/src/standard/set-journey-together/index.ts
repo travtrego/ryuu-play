@@ -1,4 +1,5 @@
 import { Card } from '@ptcg/common';
+import { RedeemableTicket } from './redeemable-ticket';
 import { DudunsparceEx } from './dudunsparce-ex';
 import { BlackBeltsTraining } from './black-belts-training';
 import { BlazikenEx } from './blaziken-ex';
@@ -25,4 +26,5 @@ export const setJourneyTogether: Card[] = [
   new BrocksScouting(),
   new BlackBeltsTraining(),
   new DudunsparceEx(),
+  new RedeemableTicket(),
 ];

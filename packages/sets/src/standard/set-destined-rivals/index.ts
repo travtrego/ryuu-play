@@ -1,4 +1,8 @@
 import { Card } from '@ptcg/common';
+import { EthansCyndaquil } from './ethans-cyndaquil';
+import { EthansQuilava } from './ethans-quilava';
+import { EthansTyphlosion } from './ethans-typhlosion';
+import { EthansAdventure } from './ethans-adventure';
 import { SacredAsh } from './sacred-ash';
 import { CombuskenDRI } from './combusken';
 import { TorchicDRI } from './torchic';
@@ -67,4 +71,8 @@ export const setDestinedRivals: Card[] = [
   new MarniesMorgrem(),
   new MarniesGrimmsnarlEx(),
   new SpikemuthGym(),
+  new EthansCyndaquil(),
+  new EthansQuilava(),
+  new EthansTyphlosion(),
+  new EthansAdventure(),
 ];
