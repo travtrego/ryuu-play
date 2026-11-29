@@ -847,6 +847,42 @@ export const MODERN_DECKS: ModernDeck[] = [
       ['Ignition Energy WHT', 3],
       ['Neo Upper Energy TEF', 1]
     ]
+  },
+
+  {
+    id: 'sv-ethans-typhlosion',
+    name: 'Ethan\'s Typhlosion',
+    source: 'Fall 2026 LAIC (data/meta-decks/online-2026-ethans-typhlosion.json)',
+    cards: [
+      ['Ethan\'s Cyndaquil DRI', 4],
+      ['Ethan\'s Quilava DRI', 4],
+      ['Ethan\'s Typhlosion DRI', 3],
+      ['Dreepy TWM', 2],
+      ['Drakloak TWM', 2],
+      ['Victini SSP', 2],
+      ['Shaymin DRI', 1],
+      ['Fezandipiti ex ASC', 1],
+      ['Ethan\'s Adventure DRI', 4],
+      ['Lillie\'s Determination MEG', 2],
+      ['Boss\'s Orders MEG', 2],
+      ['Lana\'s Aid TWM', 1],
+      ['Kieran TWM', 1],
+      ['Poké Pad POR', 4],
+      ['Ultra Ball MEG', 4],
+      ['Buddy-Buddy Poffin TEF', 3],
+      ['Night Stretcher ASC', 2],
+      ['Rare Candy MEG', 2],
+      ['Redeemable Ticket JTG', 1],
+      ['Special Red Card CRI', 1],
+      ['Secret Box TWM', 1],
+      ['Sacred Ash DRI', 1],
+      ['Blowtorch PFL', 1],
+      ['Brave Bangle WHT', 2],
+      ['Battle Cage PFL', 2],
+      ['Team Rocket\'s Watchtower DRI', 1],
+      ['Gravity Mountain SSP', 1],
+      ['Fire Energy EVO', 5]
+    ]
   }
 
 ];

@@ -1,4 +1,5 @@
 import { Card } from '@ptcg/common';
+import { Blowtorch } from './blowtorch';
 import { BunearyPFL } from './buneary';
 import { MegaLopunnyEx } from './mega-lopunny-ex';
 import { BattleCage } from './battle-cage';
@@ -27,4 +28,5 @@ export const setPhantasmalFlames: Card[] = [
   new MegaSharpedoEx(),
   new ToxelPFL(),
   new ToxtricityPFL(),
+  new Blowtorch(),
 ];

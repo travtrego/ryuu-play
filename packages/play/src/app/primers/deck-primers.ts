@@ -348,4 +348,27 @@ export const DECK_PRIMERS: { [deckId: string]: DeckPrimerText } = {
     ]
   },
 
+  'sv-ethans-typhlosion': {
+    plan: 'Ethan\'s Typhlosion is the attacker. Evolve Ethan\'s Cyndaquil into Ethan\'s Quilava, then Ethan\'s '
+      + 'Typhlosion (Rare Candy skips Quilava). Its Buddy Blast costs only 1 Fire Energy and does 40, plus 60 for '
+      + 'each Ethan\'s Adventure in your discard pile, so every Ethan\'s Adventure you play makes it hit harder. '
+      + 'Steam Artillery (2 Fire and 1 more) does a flat 160.',
+    tips: [
+      'Ethan\'s Adventure finds up to 3 Ethan\'s Pokémon and Basic Fire Energy. A Supporter stays beside your '
+        + 'Active Pokémon until the end of your turn, so the one you play this turn counts for Buddy Blast only '
+        + 'from your next turn.',
+      'Ethan\'s Quilava\'s Bonded by the Journey finds an Ethan\'s Adventure from your deck once a turn: two '
+        + 'Quilava (or Typhlosion later) keep the Supporter coming.',
+      'Victini\'s Victory Cheer adds 10 to attacks by your Evolution Fire Pokémon on the opponent\'s Active, and '
+        + 'Brave Bangle adds 30 against a Pokémon ex. Kieran adds 30 more against an Active Pokémon ex, or switches.',
+      'Drakloak\'s Recon Directive looks at the top 2 cards once a turn and keeps 1.',
+      'Shaymin protects your Benched Pokémon without a Rule Box from attack damage; Battle Cage stops damage '
+        + 'counters from being put on Benched Pokémon by effects.',
+      'Blowtorch (discard a Basic Fire Energy from your hand) removes a Pokémon Tool, a Special Energy or a '
+        + 'Stadium. Gravity Mountain gives every Stage 2 -30 HP, your Typhlosion too: play it only when it helps.',
+      'Redeemable Ticket swaps your face-down Prize cards for the top cards of your deck, which can free a key '
+        + 'card that was stuck in your Prizes.',
+    ]
+  },
+
 };

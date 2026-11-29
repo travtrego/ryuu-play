@@ -1,0 +1,39 @@
+{
+  "id": "online-2026-ethans-typhlosion",
+  "name": "Ethan's Typhlosion — Fall 2026",
+  "format": "standard",
+  "asOf": "2026-11-29",
+  "source": "Yasmin Kiss, 82nd at LAIC 2026-27 São Paulo, 20 Nov 2026, limitlesstcg.com/decks/list/31415 (read 2026-11-29; the newest list on limitlesstcg.com/cards/en/DRI/34/decklists). Ethan's Typhlosion was 0.86% (27th) of Delta Reign entries on dittobase.com/tcg/decks/meta, 6-28 Nov 2026, 240 events (read 2026-11-29); Mega Rayquaza, Crustle and Iron Thorns, the higher-share archetypes not yet in RyuuPlay, stay blocked on Delta Reign split Stadiums.",
+  "cards": [
+    { "count": 4, "name": "Ethan's Cyndaquil", "set": "DRI", "number": "32", "category": "pokemon" },
+    { "count": 4, "name": "Ethan's Quilava", "set": "DRI", "number": "33", "category": "pokemon" },
+    { "count": 3, "name": "Ethan's Typhlosion", "set": "DRI", "number": "34", "category": "pokemon" },
+    { "count": 2, "name": "Dreepy", "set": "TWM", "number": "128", "category": "pokemon" },
+    { "count": 2, "name": "Drakloak", "set": "TWM", "number": "129", "category": "pokemon" },
+    { "count": 2, "name": "Victini", "set": "SSP", "number": "21", "category": "pokemon" },
+    { "count": 1, "name": "Shaymin", "set": "DRI", "number": "10", "category": "pokemon" },
+    { "count": 1, "name": "Fezandipiti ex", "set": "ASC", "number": "142", "category": "pokemon" },
+
+    { "count": 4, "name": "Ethan's Adventure", "set": "DRI", "number": "165", "category": "trainer" },
+    { "count": 2, "name": "Lillie's Determination", "set": "MEG", "number": "119", "category": "trainer" },
+    { "count": 2, "name": "Boss's Orders", "set": "MEG", "number": "114", "category": "trainer" },
+    { "count": 1, "name": "Lana's Aid", "set": "TWM", "number": "155", "category": "trainer" },
+    { "count": 1, "name": "Kieran", "set": "TWM", "number": "154", "category": "trainer" },
+    { "count": 4, "name": "Poké Pad", "set": "POR", "number": "81", "category": "trainer" },
+    { "count": 4, "name": "Ultra Ball", "set": "MEG", "number": "131", "category": "trainer" },
+    { "count": 3, "name": "Buddy-Buddy Poffin", "set": "TEF", "number": "144", "category": "trainer" },
+    { "count": 2, "name": "Night Stretcher", "set": "ASC", "number": "196", "category": "trainer" },
+    { "count": 2, "name": "Rare Candy", "set": "MEG", "number": "125", "category": "trainer" },
+    { "count": 1, "name": "Redeemable Ticket", "set": "JTG", "number": "156", "category": "trainer" },
+    { "count": 1, "name": "Special Red Card", "set": "CRI", "number": "82", "category": "trainer" },
+    { "count": 1, "name": "Secret Box", "set": "TWM", "number": "163", "category": "trainer" },
+    { "count": 1, "name": "Sacred Ash", "set": "DRI", "number": "168", "category": "trainer" },
+    { "count": 1, "name": "Blowtorch", "set": "PFL", "number": "86", "category": "trainer" },
+    { "count": 2, "name": "Brave Bangle", "set": "WHT", "number": "80", "category": "trainer" },
+    { "count": 2, "name": "Battle Cage", "set": "PFL", "number": "85", "category": "trainer" },
+    { "count": 1, "name": "Team Rocket's Watchtower", "set": "DRI", "number": "180", "category": "trainer" },
+    { "count": 1, "name": "Gravity Mountain", "set": "SSP", "number": "177", "category": "trainer" },
+
+    { "count": 5, "name": "Fire Energy", "set": "MEE", "number": "10", "category": "energy", "basic": true }
+  ]
+}
