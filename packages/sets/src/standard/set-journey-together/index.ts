@@ -12,6 +12,7 @@ import { NsPurrloin } from './ns-purrloin';
 import { NsReshiram } from './ns-reshiram';
 import { NsZoroarkEx } from './ns-zoroark-ex';
 import { NsZorua } from './ns-zorua';
+import { SpikyEnergy } from './spiky-energy';
 
 export const setJourneyTogether: Card[] = [
   new BlazikenEx(),
@@ -27,4 +28,5 @@ export const setJourneyTogether: Card[] = [
   new BlackBeltsTraining(),
   new DudunsparceEx(),
   new RedeemableTicket(),
+  new SpikyEnergy(),
 ];

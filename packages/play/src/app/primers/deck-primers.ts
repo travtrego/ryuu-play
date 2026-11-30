@@ -371,4 +371,23 @@ export const DECK_PRIMERS: { [deckId: string]: DeckPrimerText } = {
     ]
   },
 
+  'sv-toucannon': {
+    plan: 'Toucannon is the attacker. Evolve Pikipek into Trumbeak, then Toucannon (Rare Candy skips Trumbeak). '
+      + 'Its Feather Rondo costs only 1 Energy and does 60, plus 20 for each Benched Pokémon on both sides, so '
+      + 'fill your Bench early with Buddy-Buddy Poffin. Each Toucannon in play can draw a card once a turn with '
+      + 'Aerial Draw.',
+    tips: [
+      'Feather Rondo counts your opponent\'s Bench too: a full Bench on both sides is 60 + 200 = 260 damage.',
+      'Hassel can be played only after one of your Pokémon was Knocked Out during your opponent\'s last turn: '
+        + 'look at the top 8 cards of your deck and take any 3. Lillie\'s Determination is the Supporter for '
+        + 'the other turns.',
+      'Mist Energy stops the effects of your opponent\'s attacks on that Pokémon (not damage); Spiky Energy puts '
+        + '2 damage counters on a Pokémon that damages your Active one with an attack.',
+      'Air Balloon lowers the Retreat Cost by 2, so Toucannon retreats for free. Battle Cage stops damage counters '
+        + 'from being put on Benched Pokémon by effects.',
+      'Trumbeak\'s Fly does nothing on tails; on heads it is safe from attacks during your opponent\'s next turn.',
+      'Aerial Draw is optional: skip it when your deck is getting small.',
+    ]
+  },
+
 };
