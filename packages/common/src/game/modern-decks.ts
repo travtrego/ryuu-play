@@ -883,6 +883,35 @@ export const MODERN_DECKS: ModernDeck[] = [
       ['Gravity Mountain SSP', 1],
       ['Fire Energy EVO', 5]
     ]
+  },
+
+  {
+    id: 'sv-toucannon',
+    name: 'Toucannon',
+    source: 'Fall 2026 online (data/meta-decks/online-2026-toucannon.json)',
+    cards: [
+      ['Pikipek PBL', 4],
+      ['Trumbeak PBL', 2],
+      ['Toucannon PBL', 4],
+      ['Fan Rotom SCR', 2],
+      ['Tatsugiri TWM', 2],
+      ['Genesect SFA', 1],
+      ['Patrat CRI', 1],
+      ['Shaymin DRI', 1],
+      ['Hassel TWM', 4],
+      ['Lillie\'s Determination MEG', 4],
+      ['Boss\'s Orders MEG', 3],
+      ['Buddy-Buddy Poffin TEF', 4],
+      ['Poké Pad POR', 4],
+      ['Rare Candy MEG', 4],
+      ['Night Stretcher ASC', 2],
+      ['Sacred Ash DRI', 1],
+      ['Air Balloon ASC', 4],
+      ['Battle Cage PFL', 4],
+      ['Mist Energy TEF', 4],
+      ['Spiky Energy JTG', 4],
+      ['Legacy Energy TWM', 1]
+    ]
   }
 
 ];

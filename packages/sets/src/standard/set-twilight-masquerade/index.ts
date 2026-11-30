@@ -29,6 +29,7 @@ import { GreninjaEx } from './greninja-ex';
 import { AbraTWM } from './abra';
 import { EnhancedHammerTWM } from './enhanced-hammer';
 import { JammingTower } from './jamming-tower';
+import { Hassel } from './hassel';
 
 export const setTwilightMasquerade: Card[] = [
   new HandheldFan(),
@@ -61,4 +62,5 @@ export const setTwilightMasquerade: Card[] = [
   new EnhancedHammerTWM(),
   new FroslassTWM(),
   new JammingTower(),
+  new Hassel(),
 ];

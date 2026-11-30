@@ -123,24 +123,26 @@ owner handed from the GPT lane to Claude. Issue #2's lane split is retired.
 - **Deck 26, Ethan's Typhlosion — done end-to-end** (2026-11-29, first
   entry below), 28 of 28 cards. `isEthansPokemon` (name starts with
   "Ethan's") is in `set-destined-rivals/ethan-utils.ts`.
-- **Next: deck 27.** dittobase.com/tcg/decks/meta (Delta Reign, 6-28 Nov
-  2026, 240 events, read 2026-11-29) archetypes not yet in RyuuPlay, by
+- **Deck 27, Toucannon — done end-to-end** (2026-11-30, first entry
+  below), 21 of 21 cards. **Spiky Energy JTG is in** (also used by Crustle).
+- **Next: deck 28.** www.dittobase.com/tcg/decks/meta (Delta Reign, 6-28 Nov
+  2026, 240 events, read 2026-11-30) archetypes not yet in RyuuPlay, by
   share: Mega Rayquaza 8.34% and Crustle 2.34% (blocked: DLR split
-  Stadiums), Iron Thorns 0.87% (blocked: Legendary Pyroduct), **Toucannon
-  0.79% (29th)**, Igglybuff 0.70%, Ogerpon Meganium Arboliva 0.65%, Mega
-  Starmie 0.63%, Beedrill 0.61%, Manectric Eelektrik 0.56%. Try Toucannon
-  next: find its newest list on the limitlesstcg.com/cards/<SET>/<n>/decklists
-  page of its main card, and run meta-audit on it first. Rayquaza / Crustle /
-  Iron Thorns stay blocked until someone can verify the DLR split Stadiums.
-  The web-fetch helper worked on 2026-11-29 (limitlesstcg.com deck and card
-  pages, www.dittobase.com, pkmncards.com, serebii.net, bulbapedia, scrydex,
-  cardcodex). It refuses URLs that did not come from this run's web search
-  or a page it already read (the non-www dittobase.com URL and a decklist
-  URL copied from this file were refused until a search or a read page
-  returned them).
+  Stadiums), Iron Thorns 0.87% (blocked: Legendary Pyroduct), **Igglybuff
+  0.70% (31st)**, Ogerpon Meganium Arboliva 0.65%, Mega Starmie 0.63%,
+  Beedrill 0.61%, Manectric Eelektrik 0.56%, Mega Malamar 0.53%, Lopunny
+  Dusknoir 0.53%. Try Igglybuff next: its archetype page on dittobase.com
+  (found by web search) lists the newest finishes with full lists. Run
+  meta-audit on the list first. Rayquaza / Crustle / Iron Thorns stay
+  blocked until someone can verify the DLR split Stadiums.
+  The web-fetch helper worked on 2026-11-30 (www.dittobase.com meta, deck
+  and card pages, serebii.net, pkmncards.com, mydextcg.com, cardcodex.com).
+  bulbapedia refused one Pikipek page, and one serebii.net page timed out
+  on a permission request.
 - **Housekeeping:** branch `claude/ryuu-access-check` exists on GitHub (made
-  by the 2026-11-29 setup dry-run check, which created it); deleting it was
-  refused by this run's permissions. The owner can delete it.
+  by the setup dry-run check, which creates it when missing; the 2026-11-30
+  run's dry run still reported "[new branch]", so it may already be gone).
+  The owner can delete it if it is there.
 - **Bot weakness with Talonflame Dusknoir:** 12 of 20 seeded mirrors ended
   by deck-out (Mega Kangaskhan ex's Run Errand draws 2 every turn it is
   Active, and Talon Hunt takes 2 more). Same family as priority 2(b).
@@ -301,6 +303,56 @@ game** with the Tips panel; a recap is piece 4.
   `claude/pokemon-tcg-ai-trainer-3m3qqe` (2026-09-29). Leave it alone.
 
 ---
+
+## 2026-11-30 (1) — Toucannon end-to-end (deck 27)
+
+Branch `claude/ryuu-2026-11-30-toucannon`.
+
+- **Meta check:** www.dittobase.com/tcg/decks/meta (Delta Reign, 6-28 Nov
+  2026, 240 events, 13,514 entries, read 2026-11-30). Toucannon is 0.79%
+  (29th); the archetypes above it not yet in RyuuPlay (Mega Rayquaza,
+  Crustle, Iron Thorns) are still blocked on DLR split Stadiums. List:
+  Annaesse, 3rd of 25 at 16° Torneo del circuito CarroTCG/Prof. Fili, 5 Nov
+  2026, the newest on dittobase.com's Toucannon archetype page (last played
+  5 Nov 2026, so it is from just before the Delta Reign window; every card in
+  it is in the modern Standard format). Not a big event, but the newest
+  complete list found. Stored in `data/meta-decks/online-2026-toucannon.json`.
+- **New cards (5), each with specs:** Pikipek PBL 66 (Basic C, 70 HP; Double
+  Stab C, flip 2 coins, 10 for each heads), Trumbeak PBL 67 (Stage 1, 90 HP;
+  Fly C 30: tails does nothing, heads prevents all damage from and effects of
+  attacks done to it during the opponent's next turn), Toucannon PBL 68
+  (Stage 2, 150 HP; Aerial Draw: once during your turn, draw a card; Feather
+  Rondo C 60+, 20 more for each Benched Pokémon on both sides), Hassel TWM
+  151 (Supporter: only if one of your Pokémon was Knocked Out during the
+  opponent's last turn; look at the top 8 cards, put up to 3 into your hand,
+  shuffle the rest back) and Spiky Energy JTG 159 (Special: provides C; if
+  the Active Pokémon it is attached to is damaged by an opponent's attack,
+  even if Knocked Out, put 2 damage counters on the Attacking Pokémon). All
+  three birds: Lightning Weakness ×2, Fighting Resistance -30.
+- **No engine change.** Aerial Draw is once per Toucannon (each one in play
+  has its own), like Run Away Draw. Pikipek / Trumbeak / Toucannon do not
+  check for Hide 'n' Sneak or other Ability blockers beyond what the engine
+  already does for every Ability.
+- **Verified against:** Trumbeak and Toucannon on serebii.net and
+  dittobase.com (agree; dittobase gives the stage, serebii does not; Aerial
+  Draw wording differs, same effect). Pikipek on dittobase.com and
+  mydextcg.com (agree; cardcodex.com agrees on everything it shows). Hassel
+  and Spiky Energy on pkmncards.com and serebii.net (agree). **Not on any
+  page read:** "Evolves from" for Trumbeak (Pikipek) and Toucannon
+  (Trumbeak); the pages give only the stage, and the line is the obvious
+  one. **Not checked against limitlesstcg.com.**
+- **Deck:** `sv-toucannon` in `MODERN_DECKS`, valid in the modern Standard
+  format (bot-bench spec), a primer, its own 6-game modern smoke step, 3
+  seeded "Why?" mirrors and a spec that the bot uses Feather Rondo and
+  Aerial Draw.
+- **Bot:** 20 seeded mirrors (seeds 1-20): every game had a winner, 0
+  errors, 0 rejected actions; end reasons: prizes 16, no Active Pokémon 2,
+  deck-out 2. Average 23.6 turns.
+- **Tests:** common 374, sets 3188, simple-bot 100, bot-bench 126, server
+  76; 0 failures; lint ok in all of these and play (play Karma tests and
+  `ng build` left to CI). meta-audit before: 31 decks, 781 unique cards, 758
+  implemented, 13 verify print, 10 missing; after: 32 decks, 802 / 780 / 13 /
+  9 (Spiky Energy was also missing from Crustle).
 
 ## 2026-11-29 (1) — Ethan's Typhlosion end-to-end (deck 26)
 

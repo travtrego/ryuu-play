@@ -9,6 +9,9 @@ import { Shuppet } from './shuppet';
 import { Banette } from './banette';
 import { Dhelmise } from './dhelmise';
 import { Gwynn } from './gwynn';
+import { Pikipek } from './pikipek';
+import { Trumbeak } from './trumbeak';
+import { Toucannon } from './toucannon';
 
 export const setPitchBlack: Card[] = [
   new Drilbur(),
@@ -21,4 +24,7 @@ export const setPitchBlack: Card[] = [
   new Banette(),
   new Dhelmise(),
   new Gwynn(),
+  new Pikipek(),
+  new Trumbeak(),
+  new Toucannon(),
 ];

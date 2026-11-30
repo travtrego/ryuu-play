@@ -1,0 +1,32 @@
+{
+  "id": "online-2026-toucannon",
+  "name": "Toucannon — Fall 2026",
+  "format": "standard",
+  "asOf": "2026-11-30",
+  "source": "Annaesse, 3rd of 25 at 16° Torneo del circuito CarroTCG/Prof. Fili, 5 Nov 2026 (www.dittobase.com/tcg/decks/meta/30c/toucannon-pbl/6ae398d780a8f79408d21047-3, read 2026-11-30; the newest list on dittobase.com's Toucannon archetype page, last played 5 Nov 2026). Toucannon was 0.79% (29th) of Delta Reign entries on www.dittobase.com/tcg/decks/meta, 6-28 Nov 2026, 240 events (read 2026-11-30); Mega Rayquaza, Crustle and Iron Thorns, the higher-share archetypes not yet in RyuuPlay, stay blocked on Delta Reign split Stadiums.",
+  "cards": [
+    { "count": 4, "name": "Pikipek", "set": "PBL", "number": "66", "category": "pokemon" },
+    { "count": 2, "name": "Trumbeak", "set": "PBL", "number": "67", "category": "pokemon" },
+    { "count": 4, "name": "Toucannon", "set": "PBL", "number": "68", "category": "pokemon" },
+    { "count": 2, "name": "Fan Rotom", "set": "SCR", "number": "118", "category": "pokemon" },
+    { "count": 2, "name": "Tatsugiri", "set": "TWM", "number": "131", "category": "pokemon" },
+    { "count": 1, "name": "Genesect", "set": "SFA", "number": "40", "category": "pokemon" },
+    { "count": 1, "name": "Patrat", "set": "CRI", "number": "70", "category": "pokemon" },
+    { "count": 1, "name": "Shaymin", "set": "DRI", "number": "10", "category": "pokemon" },
+
+    { "count": 4, "name": "Hassel", "set": "TWM", "number": "151", "category": "trainer" },
+    { "count": 4, "name": "Lillie's Determination", "set": "MEG", "number": "119", "category": "trainer" },
+    { "count": 3, "name": "Boss's Orders", "set": "MEG", "number": "114", "category": "trainer" },
+    { "count": 4, "name": "Buddy-Buddy Poffin", "set": "TEF", "number": "144", "category": "trainer" },
+    { "count": 4, "name": "Poké Pad", "set": "POR", "number": "81", "category": "trainer" },
+    { "count": 4, "name": "Rare Candy", "set": "MEG", "number": "125", "category": "trainer" },
+    { "count": 2, "name": "Night Stretcher", "set": "ASC", "number": "196", "category": "trainer" },
+    { "count": 1, "name": "Sacred Ash", "set": "DRI", "number": "168", "category": "trainer" },
+    { "count": 4, "name": "Air Balloon", "set": "ASC", "number": "181", "category": "trainer" },
+    { "count": 4, "name": "Battle Cage", "set": "PFL", "number": "85", "category": "trainer" },
+
+    { "count": 4, "name": "Mist Energy", "set": "TEF", "number": "161", "category": "energy" },
+    { "count": 4, "name": "Spiky Energy", "set": "JTG", "number": "159", "category": "energy" },
+    { "count": 1, "name": "Legacy Energy", "set": "TWM", "number": "167", "category": "energy" }
+  ]
+}
