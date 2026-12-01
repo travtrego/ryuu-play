@@ -1,0 +1,30 @@
+{
+  "id": "online-2026-igglybuff",
+  "name": "Igglybuff — Fall 2026",
+  "format": "standard",
+  "asOf": "2026-12-01",
+  "source": "Zack Guerrero-Welch, 7th of 12 at TAVERNA LEAGUE - SEASON 0 - DAY #11, 25 Nov 2026 (www.dittobase.com/tcg/decks/meta/dlr/limitless-igglybuff-30c-3dedb359e3a1e280/variants/igglybuff-30c-3dedb359e3a1e280/6b0217a9ada8eea1c94cfe31-7, read 2026-12-01; Limitless: play.limitlesstcg.com/tournament/6b0217a9ada8eea1c94cfe31/player/zackywelchy/decklist), the newest finish on dittobase.com's Igglybuff archetype page. Igglybuff was 0.68% (31st) of Delta Reign entries on www.dittobase.com/tcg/decks/meta, 6-30 Nov 2026, 256 events (read 2026-12-01); Mega Rayquaza, Crustle and Iron Thorns, the higher-share archetypes not yet in RyuuPlay, stay blocked on Delta Reign split Stadiums.",
+  "cards": [
+    { "count": 4, "name": "Igglybuff", "set": "30C", "number": "120", "category": "pokemon" },
+    { "count": 4, "name": "Budew", "set": "ASC", "number": "16", "category": "pokemon" },
+    { "count": 4, "name": "Ethan's Pichu", "set": "DRI", "number": "71", "category": "pokemon" },
+    { "count": 4, "name": "Tyrogue", "set": "MEG", "number": "71", "category": "pokemon" },
+
+    { "count": 4, "name": "Boss's Orders", "set": "MEG", "number": "114", "category": "trainer" },
+    { "count": 4, "name": "Lillie's Determination", "set": "MEG", "number": "119", "category": "trainer" },
+    { "count": 4, "name": "Team Rocket's Petrel", "set": "DRI", "number": "176", "category": "trainer" },
+    { "count": 2, "name": "Black Belt's Training", "set": "JTG", "number": "143", "category": "trainer" },
+    { "count": 2, "name": "Brock's Scouting", "set": "JTG", "number": "146", "category": "trainer" },
+    { "count": 1, "name": "Lana's Aid", "set": "TWM", "number": "155", "category": "trainer" },
+    { "count": 4, "name": "Buddy-Buddy Poffin", "set": "TEF", "number": "144", "category": "trainer" },
+    { "count": 4, "name": "Night Stretcher", "set": "ASC", "number": "196", "category": "trainer" },
+    { "count": 4, "name": "Poké Pad", "set": "POR", "number": "81", "category": "trainer" },
+    { "count": 2, "name": "Pokémon Catcher", "set": "POR", "number": "82", "category": "trainer" },
+    { "count": 2, "name": "Tool Scrapper", "set": "ASC", "number": "212", "category": "trainer" },
+    { "count": 1, "name": "Sacred Ash", "set": "DRI", "number": "168", "category": "trainer" },
+    { "count": 1, "name": "Special Red Card", "set": "CRI", "number": "82", "category": "trainer" },
+    { "count": 4, "name": "Brave Bangle", "set": "WHT", "number": "80", "category": "trainer" },
+    { "count": 1, "name": "Maximum Belt", "set": "TEF", "number": "154", "category": "trainer" },
+    { "count": 4, "name": "Gravity Mountain", "set": "SSP", "number": "177", "category": "trainer" }
+  ]
+}

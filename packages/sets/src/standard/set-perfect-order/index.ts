@@ -11,6 +11,7 @@ import { Drapion } from './drapion';
 import { GrowingGrassEnergy } from './growing-grass-energy';
 import { StaryuPOR } from './staryu';
 import { MegaStarmieEx } from './mega-starmie-ex';
+import { PokemonCatcherPOR } from './pokemon-catcher';
 
 export const setPerfectOrder: Card[] = [
   new TelepathicPsychicEnergy(),
@@ -25,4 +26,5 @@ export const setPerfectOrder: Card[] = [
   new RockyFightingEnergy(),
   new StaryuPOR(),
   new MegaStarmieEx(),
+  new PokemonCatcherPOR(),
 ];

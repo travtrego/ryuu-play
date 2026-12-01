@@ -390,4 +390,22 @@ export const DECK_PRIMERS: { [deckId: string]: DeckPrimerText } = {
     ]
   },
 
+  'sv-igglybuff': {
+    plan: 'A deck of 30 HP Basic Pokémon whose attacks cost no Energy, so the deck plays no Energy at all. '
+      + 'Igglybuff is the main attacker: Bouncy Circle does 30 for each of your Benched Pokémon with 30 HP, '
+      + 'so fill your Bench early with Buddy-Buddy Poffin and Brock\'s Scouting. Brave Bangle (+30) and Black '
+      + 'Belt\'s Training (+40) push the damage up against Pokémon ex.',
+    tips: [
+      'Bouncy Circle counts only your Benched Pokémon, not the Active one: a full Bench of 5 is 150 damage.',
+      'Your Pokémon have 30 HP, so expect to lose one almost every turn. Each one gives up only 1 Prize card, '
+        + 'while your opponent\'s Pokémon ex give up 2.',
+      'Ethan\'s Pichu\'s Zapping Draw does 30 and draws a card; Tyrogue\'s Pow-Pow Punching flips until tails '
+        + 'for 30 more each heads.',
+      'Budew\'s Itchy Pollen stops your opponent from playing Item cards (and Tools) during their next turn.',
+      'Night Stretcher, Lana\'s Aid and Sacred Ash get Knocked Out Pokémon back from the discard pile.',
+      'Boss\'s Orders and Pokémon Catcher (a coin flip) pull a Benched Pokémon into the Active Spot to take '
+        + 'Prizes from a Pokémon that is not ready yet.',
+    ]
+  },
+
 };
