@@ -37,6 +37,7 @@ import { MarniesImpidimp } from './marnies-impidimp';
 import { MarniesMorgrem } from './marnies-morgrem';
 import { MarniesGrimmsnarlEx } from './marnies-grimmsnarl-ex';
 import { SpikemuthGym } from './spikemuth-gym';
+import { EthansPichu } from './ethans-pichu';
 export const setDestinedRivals: Card[] = [
   new SacredAsh(),
   new CombuskenDRI(),
@@ -75,4 +76,5 @@ export const setDestinedRivals: Card[] = [
   new EthansQuilava(),
   new EthansTyphlosion(),
   new EthansAdventure(),
+  new EthansPichu(),
 ];

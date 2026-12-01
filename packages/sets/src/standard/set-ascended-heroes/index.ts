@@ -9,6 +9,7 @@ import { NightStretcherASC } from './night-stretcher';
 import { NighttimeMine } from './nighttime-mine';
 import { NsZekrom } from './ns-zekrom';
 import { TeamRocketsHonchkrow } from './team-rockets-honchkrow';
+import { ToolScrapperASC } from './tool-scrapper';
 
 export const setAscendedHeroes: Card[] = [
   new NighttimeMine(),
@@ -21,4 +22,5 @@ export const setAscendedHeroes: Card[] = [
   new SnoruntASC(),
   new MegaFroslassEx(),
   new TeamRocketsHonchkrow(),
+  new ToolScrapperASC(),
 ];

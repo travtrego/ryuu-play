@@ -125,20 +125,24 @@ owner handed from the GPT lane to Claude. Issue #2's lane split is retired.
   "Ethan's") is in `set-destined-rivals/ethan-utils.ts`.
 - **Deck 27, Toucannon — done end-to-end** (2026-11-30, first entry
   below), 21 of 21 cards. **Spiky Energy JTG is in** (also used by Crustle).
-- **Next: deck 28.** www.dittobase.com/tcg/decks/meta (Delta Reign, 6-28 Nov
-  2026, 240 events, read 2026-11-30) archetypes not yet in RyuuPlay, by
-  share: Mega Rayquaza 8.34% and Crustle 2.34% (blocked: DLR split
-  Stadiums), Iron Thorns 0.87% (blocked: Legendary Pyroduct), **Igglybuff
-  0.70% (31st)**, Ogerpon Meganium Arboliva 0.65%, Mega Starmie 0.63%,
-  Beedrill 0.61%, Manectric Eelektrik 0.56%, Mega Malamar 0.53%, Lopunny
-  Dusknoir 0.53%. Try Igglybuff next: its archetype page on dittobase.com
-  (found by web search) lists the newest finishes with full lists. Run
-  meta-audit on the list first. Rayquaza / Crustle / Iron Thorns stay
-  blocked until someone can verify the DLR split Stadiums.
-  The web-fetch helper worked on 2026-11-30 (www.dittobase.com meta, deck
-  and card pages, serebii.net, pkmncards.com, mydextcg.com, cardcodex.com).
-  bulbapedia refused one Pikipek page, and one serebii.net page timed out
-  on a permission request.
+- **Deck 28, Igglybuff — done end-to-end** (2026-12-01, first entry
+  below), 20 of 20 cards. A deck with no Energy: every attack costs nothing.
+- **Next: deck 29.** www.dittobase.com/tcg/decks/meta (Delta Reign, 6-30 Nov
+  2026, 256 events, 14,950 entries, read 2026-12-01) archetypes not yet in
+  RyuuPlay, by share: Mega Rayquaza 8.17% and Crustle 2.46% (blocked: DLR
+  split Stadiums), Iron Thorns 0.80% (blocked: Legendary Pyroduct), **Beedrill
+  0.66% (32nd)**, Ogerpon Meganium Arboliva 0.64%, Mega Starmie 0.62%,
+  Manectric Eelektrik 0.58%, Lopunny Dusknoir 0.54%, Mega Malamar 0.54%, Mega
+  Venusaur 0.51%, Okidogi Barbaracle 0.48%, Starmie Froslass 0.48%. Try
+  Beedrill next (archetype page
+  www.dittobase.com/tcg/decks/meta/dlr/beedrill-ex-cri/variants/beedrill-ex-cri-a35e818e497cd39f,
+  newest finishes have full lists). Run meta-audit on the list first.
+  **The web-fetch helper only accepts URLs that appeared in a web search
+  result in the same run**: the first fetch of the meta page on 2026-12-01
+  failed ("permission request ... not answered in time") until a web search
+  (restricted to dittobase.com) returned that URL; then it worked, as did
+  dittobase.com, pkmncards.com, serebii.net, pokedexia.com and
+  tcgstacked.com card pages. pokemoncard.io refused one page.
 - **Housekeeping:** branch `claude/ryuu-access-check` exists on GitHub (made
   by the setup dry-run check, which creates it when missing; the 2026-11-30
   run's dry run still reported "[new branch]", so it may already be gone).
@@ -303,6 +307,56 @@ game** with the Tips panel; a recap is piece 4.
   `claude/pokemon-tcg-ai-trainer-3m3qqe` (2026-09-29). Leave it alone.
 
 ---
+
+## 2026-12-01 (1) — Igglybuff end-to-end (deck 28)
+
+Branch `claude/ryuu-2026-12-01-igglybuff`.
+
+- **Meta check:** www.dittobase.com/tcg/decks/meta (Delta Reign, 6-30 Nov
+  2026, 256 events, 14,950 entries, read 2026-12-01). Igglybuff is 0.68%
+  (31st); the archetypes above it not yet in RyuuPlay (Mega Rayquaza,
+  Crustle, Iron Thorns) are still blocked on DLR split Stadiums. List: Zack
+  Guerrero-Welch, 7th of 12 at TAVERNA LEAGUE - SEASON 0 - DAY #11, 25 Nov
+  2026, the newest finish on dittobase.com's Igglybuff archetype page (a small
+  online event; the newest complete list found). 16 Pokémon (4 each of
+  Igglybuff, Budew, Ethan's Pichu, Tyrogue, all 30 HP Basics with free
+  attacks), 44 Trainers, **no Energy**. Stored in
+  `data/meta-decks/online-2026-igglybuff.json`.
+- **New cards (5), each with specs:** Igglybuff 30C 120 (Basic C, 30 HP;
+  Bouncy Circle, no cost, 30× for each of your Benched Pokémon with a
+  maximum HP of 30), Ethan's Pichu DRI 71 (Basic L, 30 HP; Zapping Draw, no
+  cost, 30, draw a card), Tyrogue MEG 71 (Basic F, 30 HP; Pow-Pow Punching,
+  no cost, 10+, flip until tails, 30 more for each heads; Weakness P),
+  Pokémon Catcher POR 82 and Tool Scrapper ASC 212 (reprints that reuse the
+  tested Black & White effects). Igglybuff and Pichu: Fighting Weakness, all
+  three: no Resistance, Retreat 0.
+- **No engine change.** Bouncy Circle reads maximum HP through
+  `CheckHpEffect`, so an HP-changing Tool counts (spec). Tool Scrapper ASC
+  says "up to 2 Pokémon Tools"; the shared effect picks up to 2 Pokémon with
+  a Tool and discards their Tools, the same thing while a Pokémon can hold
+  only 1 Tool.
+- **Verified against:** Igglybuff on dittobase.com, pokedexia.com and
+  tcgstacked.com (verbatim attack text agrees; Retreat 0 on pokedexia.com and
+  the Japanese print on limitlesstcg.com). Ethan's Pichu on pkmncards.com,
+  serebii.net and dittobase.com (agree; serebii omits damage and Retreat).
+  Tyrogue on pkmncards.com and dittobase.com (agree). Pokémon Catcher on
+  dittobase.com and serebii.net (same effect, different wording). Tool
+  Scrapper on dittobase.com and cardcodex.com (agree; cardcodex from a page
+  summary). The other 15 cards were already in RyuuPlay. **Not checked
+  against limitlesstcg.com English pages.**
+- **Deck:** `sv-igglybuff` in `MODERN_DECKS`, valid in the modern Standard
+  format (bot-bench spec), a primer, its own 6-game modern smoke step, 3
+  seeded "Why?" mirrors and a spec that the bot uses Bouncy Circle and
+  Zapping Draw.
+- **Bot:** 20 seeded mirrors (seed 1): every game had a winner, 0 errors, 0
+  rejected actions; end reasons: prizes 18, no Active Pokémon 2. Average 11.8
+  turns (2-14); the player going first won only 3 of 20.
+- **Tests:** common 374, sets 3200, simple-bot 100, bot-bench 130, server
+  76; 0 failures; lint ok in all of these and play (play Karma tests and
+  `ng build` left to CI).
+  meta-audit before: 32 decks, 802 unique cards, 780 implemented, 13 verify
+  print, 9 missing (with the new list added, before the cards: 33 / 822 /
+  795 / 15 / 12); after: 33 decks, 822 / 800 / 13 / 9.
 
 ## 2026-11-30 (1) — Toucannon end-to-end (deck 27)
 

@@ -912,6 +912,34 @@ export const MODERN_DECKS: ModernDeck[] = [
       ['Spiky Energy JTG', 4],
       ['Legacy Energy TWM', 1]
     ]
+  },
+
+  {
+    id: 'sv-igglybuff',
+    name: 'Igglybuff',
+    source: 'Fall 2026 online (data/meta-decks/online-2026-igglybuff.json)',
+    cards: [
+      ['Igglybuff 30C', 4],
+      ['Budew ASC', 4],
+      ['Ethan\'s Pichu DRI', 4],
+      ['Tyrogue MEG', 4],
+      ['Boss\'s Orders MEG', 4],
+      ['Lillie\'s Determination MEG', 4],
+      ['Team Rocket\'s Petrel DRI', 4],
+      ['Black Belt\'s Training JTG', 2],
+      ['Brock\'s Scouting JTG', 2],
+      ['Lana\'s Aid TWM', 1],
+      ['Buddy-Buddy Poffin TEF', 4],
+      ['Night Stretcher ASC', 4],
+      ['Poké Pad POR', 4],
+      ['Pokémon Catcher POR', 2],
+      ['Tool Scrapper ASC', 2],
+      ['Sacred Ash DRI', 1],
+      ['Special Red Card CRI', 1],
+      ['Brave Bangle WHT', 4],
+      ['Maximum Belt TEF', 1],
+      ['Gravity Mountain SSP', 4]
+    ]
   }
 
 ];
