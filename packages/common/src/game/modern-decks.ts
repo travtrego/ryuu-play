@@ -940,6 +940,37 @@ export const MODERN_DECKS: ModernDeck[] = [
       ['Maximum Belt TEF', 1],
       ['Gravity Mountain SSP', 4]
     ]
+  },
+
+  {
+    id: 'sv-beedrill',
+    name: 'Beedrill ex',
+    source: 'Fall 2026 online (data/meta-decks/online-2026-beedrill.json)',
+    cards: [
+      ['Weedle CRI', 4],
+      ['Kakuna CRI', 4],
+      ['Beedrill ex CRI', 4],
+      ['Dunsparce TEF', 2],
+      ['Dunsparce JTG', 2],
+      ['Dudunsparce TEF', 3],
+      ['Fan Rotom SCR', 1],
+      ['Fezandipiti ex ASC', 1],
+      ['Meowth ex POR', 1],
+      ['Lillie\'s Determination MEG', 4],
+      ['Boss\'s Orders MEG', 2],
+      ['Dawn PFL', 2],
+      ['Judge POR', 1],
+      ['Ultra Ball MEG', 4],
+      ['Poké Pad POR', 4],
+      ['Bug Catching Set TWM', 4],
+      ['Buddy-Buddy Poffin TEF', 3],
+      ['Night Stretcher ASC', 2],
+      ['Sacred Ash DRI', 1],
+      ['Special Red Card CRI', 1],
+      ['Unfair Stamp TWM', 1],
+      ['Forest of Vitality MEG', 4],
+      ['Grass Energy EVO', 5]
+    ]
   }
 
 ];

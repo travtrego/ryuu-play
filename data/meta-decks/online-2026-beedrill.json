@@ -1,0 +1,34 @@
+{
+  "id": "online-2026-beedrill",
+  "name": "Beedrill ex — Fall 2026",
+  "format": "standard",
+  "asOf": "2026-12-02",
+  "source": "Kztyllo, 2nd of 83 at Nightshades Monday Cup 8, 1 Dec 2026, 7-2-1 (www.dittobase.com/tcg/decks/meta/dlr/beedrill-ex-cri/variants/beedrill-ex-cri-a35e818e497cd39f/6aad8450e905c1db68744641-2, read 2026-12-02; Limitless: play.limitlesstcg.com/tournament/6aad8450e905c1db68744641/player/kztyllo/decklist), the newest finish and the representative list on dittobase.com's Beedrill archetype page. Beedrill was 0.66% (32nd) of Delta Reign entries on www.dittobase.com/tcg/decks/meta, 6-30 Nov 2026, 256 events, 14,950 entries (read 2026-12-02); Mega Rayquaza, Crustle and Iron Thorns, the higher-share archetypes not yet in RyuuPlay, stay blocked on Delta Reign split Stadiums.",
+  "cards": [
+    { "count": 4, "name": "Weedle", "set": "CRI", "number": "1", "category": "pokemon" },
+    { "count": 4, "name": "Kakuna", "set": "CRI", "number": "2", "category": "pokemon" },
+    { "count": 4, "name": "Beedrill ex", "set": "CRI", "number": "3", "category": "pokemon" },
+    { "count": 2, "name": "Dunsparce", "set": "TEF", "number": "128", "category": "pokemon" },
+    { "count": 2, "name": "Dunsparce", "set": "JTG", "number": "120", "category": "pokemon" },
+    { "count": 3, "name": "Dudunsparce", "set": "TEF", "number": "129", "category": "pokemon" },
+    { "count": 1, "name": "Fan Rotom", "set": "SCR", "number": "118", "category": "pokemon" },
+    { "count": 1, "name": "Fezandipiti ex", "set": "ASC", "number": "142", "category": "pokemon" },
+    { "count": 1, "name": "Meowth ex", "set": "POR", "number": "62", "category": "pokemon" },
+
+    { "count": 4, "name": "Lillie's Determination", "set": "MEG", "number": "119", "category": "trainer" },
+    { "count": 2, "name": "Boss's Orders", "set": "MEG", "number": "114", "category": "trainer" },
+    { "count": 2, "name": "Dawn", "set": "PFL", "number": "87", "category": "trainer" },
+    { "count": 1, "name": "Judge", "set": "POR", "number": "76", "category": "trainer" },
+    { "count": 4, "name": "Ultra Ball", "set": "MEG", "number": "131", "category": "trainer" },
+    { "count": 4, "name": "Poké Pad", "set": "POR", "number": "81", "category": "trainer" },
+    { "count": 4, "name": "Bug Catching Set", "set": "TWM", "number": "143", "category": "trainer" },
+    { "count": 3, "name": "Buddy-Buddy Poffin", "set": "TEF", "number": "144", "category": "trainer" },
+    { "count": 2, "name": "Night Stretcher", "set": "ASC", "number": "196", "category": "trainer" },
+    { "count": 1, "name": "Sacred Ash", "set": "DRI", "number": "168", "category": "trainer" },
+    { "count": 1, "name": "Special Red Card", "set": "CRI", "number": "82", "category": "trainer" },
+    { "count": 1, "name": "Unfair Stamp", "set": "TWM", "number": "165", "category": "trainer" },
+    { "count": 4, "name": "Forest of Vitality", "set": "MEG", "number": "117", "category": "trainer" },
+
+    { "count": 5, "name": "Grass Energy", "set": "MEE", "number": "9", "category": "energy", "basic": true }
+  ]
+}
