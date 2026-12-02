@@ -127,22 +127,24 @@ owner handed from the GPT lane to Claude. Issue #2's lane split is retired.
   below), 21 of 21 cards. **Spiky Energy JTG is in** (also used by Crustle).
 - **Deck 28, Igglybuff — done end-to-end** (2026-12-01, first entry
   below), 20 of 20 cards. A deck with no Energy: every attack costs nothing.
-- **Next: deck 29.** www.dittobase.com/tcg/decks/meta (Delta Reign, 6-30 Nov
-  2026, 256 events, 14,950 entries, read 2026-12-01) archetypes not yet in
-  RyuuPlay, by share: Mega Rayquaza 8.17% and Crustle 2.46% (blocked: DLR
-  split Stadiums), Iron Thorns 0.80% (blocked: Legendary Pyroduct), **Beedrill
-  0.66% (32nd)**, Ogerpon Meganium Arboliva 0.64%, Mega Starmie 0.62%,
+- **Deck 29, Beedrill ex — done end-to-end** (2026-12-02, first entry
+  below), 23 of 23 cards. This run had its own WebFetch tool (no helper
+  needed).
+- **Next: deck 30.** www.dittobase.com/tcg/decks/meta (Delta Reign, 6-30 Nov
+  2026, 256 events, 14,950 entries, re-read 2026-12-02, unchanged) archetypes
+  not yet in RyuuPlay, by share: Mega Rayquaza 8.17% and Crustle 2.46%
+  (blocked: DLR split Stadiums), Iron Thorns 0.80% (blocked: Legendary
+  Pyroduct), **Ogerpon Meganium Arboliva 0.64% (33rd)**, Mega Starmie 0.62%,
   Manectric Eelektrik 0.58%, Lopunny Dusknoir 0.54%, Mega Malamar 0.54%, Mega
-  Venusaur 0.51%, Okidogi Barbaracle 0.48%, Starmie Froslass 0.48%. Try
-  Beedrill next (archetype page
-  www.dittobase.com/tcg/decks/meta/dlr/beedrill-ex-cri/variants/beedrill-ex-cri-a35e818e497cd39f,
-  newest finishes have full lists). Run meta-audit on the list first.
-  **The web-fetch helper only accepts URLs that appeared in a web search
-  result in the same run**: the first fetch of the meta page on 2026-12-01
-  failed ("permission request ... not answered in time") until a web search
-  (restricted to dittobase.com) returned that URL; then it worked, as did
-  dittobase.com, pkmncards.com, serebii.net, pokedexia.com and
-  tcgstacked.com card pages. pokemoncard.io refused one page.
+  Venusaur 0.51%, Okidogi Barbaracle 0.48%, Starmie Froslass 0.48%, Mega
+  Charizard Y 0.47%. Try Ogerpon Meganium Arboliva next (archetype page
+  www.dittobase.com/tcg/decks/meta/dlr/ogerpon-meganium-arboliva/variants/ogerpon-meganium-arboliva-9ab219e16a36ed13;
+  most cards should already be in from deck 12). Run meta-audit on the list
+  first. **Web pages:** fetch only URLs that appeared in a web search result
+  in the same run. On 2026-12-02 limitlesstcg.com/cards/CRI/<n>,
+  serebii.net/card/chaosrising/<n>.shtml, dittobase.com card and deck pages
+  and one bulbapedia page worked; other bulbapedia pages and pokemoncard.io
+  failed ("client_error"); pokellector.com pages carry no card text.
 - **Housekeeping:** branch `claude/ryuu-access-check` exists on GitHub (made
   by the setup dry-run check, which creates it when missing; the 2026-11-30
   run's dry run still reported "[new branch]", so it may already be gone).
@@ -307,6 +309,48 @@ game** with the Tips panel; a recap is piece 4.
   `claude/pokemon-tcg-ai-trainer-3m3qqe` (2026-09-29). Leave it alone.
 
 ---
+
+## 2026-12-02 (1) — Beedrill ex end-to-end (deck 29)
+
+Branch `claude/ryuu-2026-12-02-beedrill`.
+
+- **Meta check:** www.dittobase.com/tcg/decks/meta (Delta Reign, 6-30 Nov
+  2026, 256 events, 14,950 entries, re-read 2026-12-02). Beedrill is 0.66%
+  (32nd); the archetypes above it not yet in RyuuPlay (Mega Rayquaza,
+  Crustle, Iron Thorns) are still blocked on DLR split Stadiums. List:
+  Kztyllo, 2nd of 83 (7-2-1) at Nightshades Monday Cup 8, 1 Dec 2026, the
+  newest finish and the representative list on dittobase.com's Beedrill
+  archetype page. 22 Pokémon (4-4-4 Weedle / Kakuna / Beedrill ex CRI, 4
+  Dunsparce, 3 Dudunsparce, Fan Rotom, Fezandipiti ex, Meowth ex), 33
+  Trainers (4 Forest of Vitality), 5 Grass Energy. Stored in
+  `data/meta-decks/online-2026-beedrill.json`.
+- **New cards (3), each with specs:** Weedle CRI 1 (Basic G, 50 HP; Surprise
+  Attack, G, 30, flip a coin, tails does nothing; Retreat 1), Kakuna CRI 2
+  (Stage 1 G, 80 HP; Ability Exoskeleton, takes 20 less damage from attacks
+  after Weakness and Resistance; Hang Down, G, 20; Retreat 3), Beedrill ex CRI
+  3 (Stage 2 G Pokémon ex, 310 HP; Rumbling Bees, G, 110× for each of your
+  Beedrill and Beedrill ex in play; Retreat 1). All three: Fire Weakness, no
+  Resistance.
+- **No engine change.** Exoskeleton follows Bouffalant's Bouffer (reduces the
+  `PutDamageEffect` during an attack, checked through a `PowerEffect` so an
+  Ability lock turns it off; spec with Flutter Mane). Rumbling Bees counts
+  your Pokémon named "Beedrill" or "Beedrill ex", Active and Bench.
+- **Verified against:** Beedrill ex on limitlesstcg.com, dittobase.com and
+  serebii.net (agree; serebii has a typo "Rubmling"). Kakuna on
+  limitlesstcg.com and serebii.net (agree). Weedle on serebii.net and
+  bulbapedia (agree). The other 20 cards were already in RyuuPlay.
+- **Deck:** `sv-beedrill` in `MODERN_DECKS`, valid in the modern Standard
+  format (bot-bench spec), a primer, its own 6-game modern smoke step, 3
+  seeded "Why?" mirrors and a spec that the bot uses Rumbling Bees.
+- **Bot:** 20 seeded mirrors (seed 1): every game had a winner, 0 errors, 0
+  rejected actions; end reasons: prizes 18, no Active Pokémon 2. Average 16.8
+  turns (9-24); the player going first won 6 of 20.
+- **Tests:** common 374, sets 3211, simple-bot 100, bot-bench 134, server
+  76; 0 failures; lint ok in all of these and play (play Karma tests and
+  `ng build` left to CI).
+  meta-audit before: 33 decks, 822 unique cards, 800 implemented, 13 verify
+  print, 9 missing (with the new list added, before the cards: 34 / 845 /
+  820 / 15 / 10); after: 34 decks, 845 / 823 / 13 / 9.
 
 ## 2026-12-01 (1) — Igglybuff end-to-end (deck 28)
 

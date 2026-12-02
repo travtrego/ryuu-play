@@ -408,4 +408,21 @@ export const DECK_PRIMERS: { [deckId: string]: DeckPrimerText } = {
     ]
   },
 
+  'sv-beedrill': {
+    plan: 'Build a Bench of Beedrill ex: Rumbling Bees costs only one Grass Energy and does 110 for each of your '
+      + 'Beedrill ex in play, so two do 220 and three do 330. Forest of Vitality lets Grass Pokémon evolve the '
+      + 'turn they are played, so Weedle can become Kakuna and then Beedrill ex in one turn (not on your first '
+      + 'turn). Dudunsparce draws cards to keep the Beedrill line coming.',
+    tips: [
+      'Rumbling Bees counts your Beedrill ex on the Bench too, so get as many onto the Bench as you can.',
+      'Dawn finds a Basic, a Stage 1 and a Stage 2 Pokémon at once: a whole Weedle, Kakuna, Beedrill ex line.',
+      'Bug Catching Set looks at the top 7 cards for Grass Pokémon and Grass Energy; Poké Pad finds Pokémon '
+        + 'without a Rule Box (Weedle, Kakuna, Dunsparce).',
+      'Kakuna\'s Exoskeleton makes it take 20 less damage from attacks, which helps it survive a turn.',
+      'Each Beedrill ex gives up 2 Prize cards when Knocked Out, so keep spare Weedle and Kakuna ready.',
+      'Dudunsparce\'s Run Away Draw draws 3 cards but shuffles Dudunsparce back into your deck: don\'t use it '
+        + 'if that would leave you with only one Pokémon in play.',
+    ]
+  },
+
 };

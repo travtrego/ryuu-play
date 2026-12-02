@@ -71,7 +71,7 @@ describe('Modern Standard bench decks', () => {
     'sv-rockets-honchkrow', 'sv-alakazam-dusknoir', 'sv-cynthias-garchomp',
     'sv-sharpedo-toxtricity', 'sv-lucario-hariyama', 'sv-mega-golisopod',
     'sv-grimmsnarl-froslass', 'sv-talonflame-dusknoir', 'sv-mega-greninja',
-    'sv-ethans-typhlosion', 'sv-toucannon', 'sv-igglybuff'].forEach(name => (
+    'sv-ethans-typhlosion', 'sv-toucannon', 'sv-igglybuff', 'sv-beedrill'].forEach(name => (
     // Dhelmise seed 2 is a real 2-turn game (a lone 30 HP Poltchageist is Knocked
     // Out on turn 2, 0 errors), too short to check the "Why?" notes; seed 4 instead.
     name === 'sv-dhelmise' ? [1, 3, 4] : [1, 2, 3]).forEach(seed => {
@@ -168,5 +168,20 @@ describe('Modern Standard bench decks', () => {
     });
     expect(reasons.some(r => r.includes('Bouncy Circle'))).toBeTrue();
     expect(reasons.some(r => r.includes('Zapping Draw'))).toBeTrue();
+  });
+  it('uses Beedrill ex\'s Rumbling Bees', () => {
+    const deck = findDeck('sv-beedrill');
+    const reasons: string[] = [];
+    [1, 2, 3, 4, 5, 6].forEach(seed => {
+      const a = new ReasonRecorder('a');
+      const b = new ReasonRecorder('b');
+      const seats: [GameSeat, GameSeat] = [
+        { name: 'a', bot: a, deck: deck.cards },
+        { name: 'b', bot: b, deck: deck.cards }
+      ];
+      playGame(seats, seed, {}, rulesForDecks(deck, deck));
+      reasons.push(...a.reasons, ...b.reasons);
+    });
+    expect(reasons.some(r => r.includes('Rumbling Bees'))).toBeTrue();
   });
 });
