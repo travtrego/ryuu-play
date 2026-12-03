@@ -1,0 +1,37 @@
+{
+  "id": "online-2026-ogerpon-meganium-arboliva",
+  "name": "Ogerpon Meganium Arboliva — Fall 2026",
+  "format": "standard",
+  "asOf": "2026-12-03",
+  "source": "Victor Carreira, 1st of 95 at Hit Cup #23 | TCG Live, 19 Nov 2026, 7-0-0, the representative list on dittobase.com's Ogerpon Meganium Arboliva archetype page (www.dittobase.com/tcg/decks/meta/dlr/ogerpon-meganium-arboliva/variants/ogerpon-meganium-arboliva-9ab219e16a36ed13, read 2026-12-03). Ogerpon Meganium Arboliva was 0.62-0.64% (30th-33rd) of Delta Reign entries on www.dittobase.com/tcg/decks/meta (109 entries, 52.43% win rate, read 2026-12-03); Mega Rayquaza, Crustle and Iron Thorns, the higher-share archetypes not yet in RyuuPlay, stay blocked on Delta Reign split Stadiums.",
+  "cards": [
+    { "count": 4, "name": "Teal Mask Ogerpon ex", "set": "TWM", "number": "25", "category": "pokemon" },
+    { "count": 2, "name": "Chikorita", "set": "MEG", "number": "8", "category": "pokemon" },
+    { "count": 2, "name": "Bayleef", "set": "MEG", "number": "9", "category": "pokemon" },
+    { "count": 2, "name": "Meganium", "set": "MEG", "number": "10", "category": "pokemon" },
+    { "count": 2, "name": "Smoliv", "set": "DLR", "number": "15", "category": "pokemon" },
+    { "count": 2, "name": "Dolliv", "set": "DLR", "number": "16", "category": "pokemon" },
+    { "count": 2, "name": "Arboliva ex", "set": "DRI", "number": "23", "category": "pokemon" },
+    { "count": 1, "name": "Hoothoot", "set": "SCR", "number": "114", "category": "pokemon" },
+    { "count": 1, "name": "Noctowl", "set": "SCR", "number": "115", "category": "pokemon" },
+    { "count": 1, "name": "Budew", "set": "ASC", "number": "16", "category": "pokemon" },
+    { "count": 1, "name": "Fezandipiti ex", "set": "ASC", "number": "142", "category": "pokemon" },
+    { "count": 1, "name": "Meowth ex", "set": "POR", "number": "62", "category": "pokemon" },
+
+    { "count": 4, "name": "Lillie's Determination", "set": "MEG", "number": "119", "category": "trainer" },
+    { "count": 2, "name": "Boss's Orders", "set": "MEG", "number": "114", "category": "trainer" },
+    { "count": 2, "name": "Dawn", "set": "PFL", "number": "87", "category": "trainer" },
+    { "count": 1, "name": "Briar", "set": "SCR", "number": "132", "category": "trainer" },
+    { "count": 1, "name": "Judge", "set": "POR", "number": "76", "category": "trainer" },
+    { "count": 1, "name": "Lana's Aid", "set": "TWM", "number": "155", "category": "trainer" },
+    { "count": 4, "name": "Bug Catching Set", "set": "TWM", "number": "143", "category": "trainer" },
+    { "count": 3, "name": "Ultra Ball", "set": "MEG", "number": "131", "category": "trainer" },
+    { "count": 2, "name": "Energy Switch", "set": "MEG", "number": "115", "category": "trainer" },
+    { "count": 2, "name": "Night Stretcher", "set": "ASC", "number": "196", "category": "trainer" },
+    { "count": 2, "name": "Poké Pad", "set": "POR", "number": "81", "category": "trainer" },
+    { "count": 1, "name": "Unfair Stamp", "set": "TWM", "number": "165", "category": "trainer" },
+    { "count": 3, "name": "Forest of Vitality", "set": "MEG", "number": "117", "category": "trainer" },
+
+    { "count": 11, "name": "Grass Energy", "set": "MEE", "number": "9", "category": "energy", "basic": true }
+  ]
+}

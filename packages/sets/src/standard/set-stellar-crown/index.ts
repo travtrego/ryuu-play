@@ -8,6 +8,8 @@ import { Slowpoke } from './slowpoke';
 import { GlassTrumpet } from './glass-trumpet';
 import { AreaZeroUnderdepths } from './area-zero-underdepths';
 import { GrandTree } from './grand-tree';
+import { HoothootSCR } from './hoothoot';
+import { NoctowlSCR } from './noctowl';
 
 export const setStellarCrown: Card[] = [
   new Crispin(),
@@ -19,4 +21,6 @@ export const setStellarCrown: Card[] = [
   new Briar(),
   new FanRotom(),
   new GrandTree(),
+  new HoothootSCR(),
+  new NoctowlSCR(),
 ];
