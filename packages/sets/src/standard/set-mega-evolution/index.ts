@@ -28,6 +28,7 @@ import { HariyamaMEG } from './hariyama';
 import { MegaSignal } from './mega-signal';
 import { SurfingBeach } from './surfing-beach';
 import { TyrogueMEG } from './tyrogue';
+import { ChikoritaMEG } from './chikorita';
 
 export const setMegaEvolution: Card[] = [
   new Abra(),
@@ -59,4 +60,5 @@ export const setMegaEvolution: Card[] = [
   new MegaSignal(),
   new SurfingBeach(),
   new TyrogueMEG(),
+  new ChikoritaMEG(),
 ];

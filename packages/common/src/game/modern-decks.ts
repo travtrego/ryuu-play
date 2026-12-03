@@ -971,6 +971,40 @@ export const MODERN_DECKS: ModernDeck[] = [
       ['Forest of Vitality MEG', 4],
       ['Grass Energy EVO', 5]
     ]
+  },
+
+  {
+    id: 'sv-ogerpon-arboliva',
+    name: 'Ogerpon Meganium Arboliva',
+    source: 'Fall 2026 online (data/meta-decks/online-2026-ogerpon-meganium-arboliva.json)',
+    cards: [
+      ['Teal Mask Ogerpon ex TWM', 4],
+      ['Chikorita MEG', 2],
+      ['Bayleef MEG', 2],
+      ['Meganium MEG', 2],
+      ['Smoliv DLR', 2],
+      ['Dolliv DLR', 2],
+      ['Arboliva ex DRI', 2],
+      ['Hoothoot SCR', 1],
+      ['Noctowl SCR', 1],
+      ['Budew ASC', 1],
+      ['Fezandipiti ex ASC', 1],
+      ['Meowth ex POR', 1],
+      ['Lillie\'s Determination MEG', 4],
+      ['Boss\'s Orders MEG', 2],
+      ['Dawn PFL', 2],
+      ['Briar SCR', 1],
+      ['Judge POR', 1],
+      ['Lana\'s Aid TWM', 1],
+      ['Bug Catching Set TWM', 4],
+      ['Ultra Ball MEG', 3],
+      ['Energy Switch MEG', 2],
+      ['Night Stretcher ASC', 2],
+      ['Poké Pad POR', 2],
+      ['Unfair Stamp TWM', 1],
+      ['Forest of Vitality MEG', 3],
+      ['Grass Energy EVO', 11]
+    ]
   }
 
 ];

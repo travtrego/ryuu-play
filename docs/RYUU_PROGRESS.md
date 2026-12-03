@@ -130,21 +130,22 @@ owner handed from the GPT lane to Claude. Issue #2's lane split is retired.
 - **Deck 29, Beedrill ex — done end-to-end** (2026-12-02, first entry
   below), 23 of 23 cards. This run had its own WebFetch tool (no helper
   needed).
-- **Next: deck 30.** www.dittobase.com/tcg/decks/meta (Delta Reign, 6-30 Nov
-  2026, 256 events, 14,950 entries, re-read 2026-12-02, unchanged) archetypes
-  not yet in RyuuPlay, by share: Mega Rayquaza 8.17% and Crustle 2.46%
-  (blocked: DLR split Stadiums), Iron Thorns 0.80% (blocked: Legendary
-  Pyroduct), **Ogerpon Meganium Arboliva 0.64% (33rd)**, Mega Starmie 0.62%,
-  Manectric Eelektrik 0.58%, Lopunny Dusknoir 0.54%, Mega Malamar 0.54%, Mega
-  Venusaur 0.51%, Okidogi Barbaracle 0.48%, Starmie Froslass 0.48%, Mega
-  Charizard Y 0.47%. Try Ogerpon Meganium Arboliva next (archetype page
-  www.dittobase.com/tcg/decks/meta/dlr/ogerpon-meganium-arboliva/variants/ogerpon-meganium-arboliva-9ab219e16a36ed13;
-  most cards should already be in from deck 12). Run meta-audit on the list
-  first. **Web pages:** fetch only URLs that appeared in a web search result
-  in the same run. On 2026-12-02 limitlesstcg.com/cards/CRI/<n>,
-  serebii.net/card/chaosrising/<n>.shtml, dittobase.com card and deck pages
-  and one bulbapedia page worked; other bulbapedia pages and pokemoncard.io
-  failed ("client_error"); pokellector.com pages carry no card text.
+- **Deck 30, Ogerpon Meganium Arboliva — done end-to-end** (2026-12-03,
+  first entry below), 26 of 26 cards. **Smoliv and Dolliv DLR are in**, and
+  Noctowl SCR's Jewel Seeker (evolve-from-hand, needs a Tera Pokémon in play).
+- **Next: deck 31.** www.dittobase.com/tcg/decks/meta (Delta Reign, 6-30 Nov
+  2026) archetypes not yet in RyuuPlay, by share: Mega Rayquaza 8.17% and
+  Crustle 2.46% (blocked: DLR split Stadiums), Iron Thorns 0.80% (blocked:
+  Legendary Pyroduct), **Mega Starmie 0.62%**, Manectric Eelektrik 0.58%,
+  Lopunny Dusknoir 0.54%, Mega Malamar 0.54%, Mega Venusaur 0.51%, Okidogi
+  Barbaracle 0.48%, Starmie Froslass 0.48%, Mega Charizard Y 0.47%. Try Mega
+  Starmie next (search "dittobase Mega Starmie decklist"; Staryu POR is
+  already in). Run meta-audit on the list first. **Web pages:** fetch only URLs
+  that appeared in a web search result in the same run. On 2026-12-03
+  limitlesstcg.com/cards/en/<SET>/<n>, serebii.net/card/<set>/<n>.shtml,
+  pkmncards.com, dittobase.com card and deck pages, tcgstacked.com and
+  pokedexia.com worked; bulbapedia failed ("client_error"); pikawiz.com and
+  cardrake.com pages carry little or no card text.
 - **Housekeeping:** branch `claude/ryuu-access-check` exists on GitHub (made
   by the setup dry-run check, which creates it when missing; the 2026-11-30
   run's dry run still reported "[new branch]", so it may already be gone).
@@ -309,6 +310,65 @@ game** with the Tips panel; a recap is piece 4.
   `claude/pokemon-tcg-ai-trainer-3m3qqe` (2026-09-29). Leave it alone.
 
 ---
+
+## 2026-12-03 (1) — Ogerpon Meganium Arboliva end-to-end (deck 30)
+
+Branch `claude/ryuu-2026-12-03-ogerpon-arboliva`.
+
+- **Meta check:** dittobase.com's Ogerpon Meganium Arboliva archetype page
+  (read 2026-12-03): 0.62% of Delta Reign entries (#30 on that page; 109
+  entries, 52.43% win rate, last played 1 Dec 2026). The archetypes above it
+  not yet in RyuuPlay (Mega Rayquaza, Crustle, Iron Thorns) are still blocked
+  on DLR split Stadiums. List: Victor Carreira, 1st of 95 (7-0-0) at Hit Cup
+  #23 | TCG Live, 19 Nov 2026, the representative list on that page. 21
+  Pokémon (4 Teal Mask Ogerpon ex, 2-2-2 Chikorita / Bayleef / Meganium MEG,
+  2-2-2 Smoliv / Dolliv DLR / Arboliva ex DRI, 1-1 Hoothoot / Noctowl SCR,
+  Budew, Fezandipiti ex, Meowth ex), 28 Trainers (3 Forest of Vitality), 11
+  Grass Energy. Stored in `data/meta-decks/online-2026-ogerpon-meganium-arboliva.json`.
+- **New cards (6), each with specs:** Chikorita MEG 8 (Basic G, 70 HP; Razor
+  Leaf, G, 20; Retreat 1; **a different card from Chikorita ASC 8**, which
+  deck 12 uses), Smoliv DLR 15 (Basic G, 60 HP; Spray Fluid, G, 20; Retreat
+  1), Dolliv DLR 16 (Stage 1 G from Smoliv, 90 HP; Leaf Step, G, 40; Retreat
+  1), Arboliva ex DRI 23 (Stage 2 G Pokémon ex from Dolliv, 310 HP; Oil
+  Salvo, G: choose 1 of your opponent's Pokémon 6 times, 20 damage per
+  choice, not affected by Weakness or Resistance; Aroma Shot, CCC, 160, this
+  Pokémon recovers from all Special Conditions; Retreat 2), Hoothoot SCR 114
+  (Basic C, 70 HP; Triple Stab, C, 10× per heads of 3 coins; Retreat 1),
+  Noctowl SCR 115 (Stage 1 C, 100 HP; Ability Jewel Seeker: when played from
+  the hand to evolve, if you have a Tera Pokémon in play, may search the deck
+  for up to 2 Trainer cards, reveal them, put them into the hand, shuffle;
+  Speed Wing, CC, 60; Retreat 1). The Grass cards are weak to Fire; Hoothoot
+  and Noctowl are weak to Lightning and resist Fighting (-30).
+- **No engine change.** Oil Salvo asks 6 single-Pokémon prompts (so the same
+  Pokémon can be chosen again), then does the total for each chosen Pokémon
+  at once as a `PutDamageEffect` (the step after Weakness and Resistance), so
+  damage prevention and Bench protection still apply. Doing one Pokémon's
+  hits as one total (rather than 20 at a time) is a reading of the text; no
+  ruling was found. It matters only against "takes N less damage" effects.
+  Jewel Seeker follows Kadabra's Psychic Draw (an `EvolveEffect` while the
+  card is still in the hand; Rare Candy counts) and checks `CardTag.TERA`.
+- **Verified against:** Arboliva ex on limitlesstcg.com, dittobase.com and
+  serebii.net (agree). Smoliv on dittobase.com, serebii.net, tcgstacked.com
+  and pokedexia.com (cardrake.com says Retreat "Free"; dittobase.com,
+  serebii.net and pokedexia.com say 1). Dolliv on dittobase.com, serebii.net and tcgstacked.com (serebii shows
+  no damage; the other two say 40; Stage 1 from dittobase.com only, and
+  Smoliv is its only pre-evolution). Hoothoot on pkmncards.com and
+  limitlesstcg.com (agree). Noctowl on pkmncards.com and dittobase.com
+  (agree). Chikorita MEG on limitlesstcg.com
+  and pkmncards.com (agree). The other 20 cards were already in RyuuPlay.
+- **Deck:** `sv-ogerpon-arboliva` in `MODERN_DECKS`, valid in the modern
+  Standard format (bot-bench spec), a primer, its own 6-game modern smoke
+  step, 3 seeded "Why?" mirrors and a spec that the bot uses an Arboliva ex
+  attack.
+- **Bot:** 20 seeded mirrors (seed 1): every game had a winner, 0 errors, 0
+  rejected actions; end reasons: prizes 17, deck-out 3. Average 29.1 turns
+  (12-76); the player going first won 10 of 20 (seat A won 16 of 20).
+- **Tests:** common 374, sets 3222, simple-bot 100, bot-bench 138, server
+  76; 0 failures; lint ok in all of these and play (play Karma tests and
+  `ng build` left to CI).
+  meta-audit before: 34 decks, 845 unique cards, 823 implemented, 13 verify
+  print, 9 missing (with the new list added, before the cards: 35 / 871 /
+  843 / 14 / 14); after: 35 decks, 871 / 849 / 13 / 9.
 
 ## 2026-12-02 (1) — Beedrill ex end-to-end (deck 29)
 

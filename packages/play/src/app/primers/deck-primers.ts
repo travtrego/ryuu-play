@@ -425,4 +425,24 @@ export const DECK_PRIMERS: { [deckId: string]: DeckPrimerText } = {
     ]
   },
 
+  'sv-ogerpon-arboliva': {
+    plan: 'Teal Mask Ogerpon ex attaches Grass Energy from your hand with Teal Dance (and draws a card) and '
+      + 'attacks with Myriad Leaf Shower (30, plus 30 for each Energy on both Active Pokémon). Meganium\'s Wild '
+      + 'Growth makes each Basic Grass Energy provide two. Arboliva ex is the second attacker: Oil Salvo costs one '
+      + 'Grass Energy and does 20 damage six times to any of your opponent\'s Pokémon, Benched ones too.',
+    tips: [
+      'Oil Salvo ignores Weakness and Resistance. Split it to Knock Out small Benched Pokémon (60 HP takes three '
+        + 'of the six hits) or put all 120 on one.',
+      'Aroma Shot (160) costs three Energy and cures Arboliva ex of Special Conditions.',
+      'Forest of Vitality lets Grass Pokémon evolve the turn they are played (not on your first turn), so '
+        + 'Smoliv can become Dolliv and then Arboliva ex in one turn.',
+      'Evolve Hoothoot into Noctowl while Teal Mask Ogerpon ex (a Tera Pokémon) is in play: Jewel Seeker finds '
+        + 'any 2 Trainer cards.',
+      'Briar takes 1 more Prize card when your Tera Pokémon Knocks Out the Active Pokémon while your opponent '
+        + 'has exactly 2 Prize cards left.',
+      'Energy Switch moves a Basic Energy from one of your Pokémon to another, for example to ready the next '
+        + 'Ogerpon.',
+    ]
+  },
+
 };
