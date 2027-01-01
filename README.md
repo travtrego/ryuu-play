@@ -5,7 +5,11 @@
 [![Strider](https://strider.kuro.ryuu.eu/keeshii/ryuu-play/badge?branch=master)](https://strider.kuro.ryuu.eu/keeshii/ryuu-play/)
 [![Matrix](https://matrix.to/img/matrix-badge.svg)](https://matrix.to/#/#ryuu-play:matrix.org)
 
-> **This fork (travtrego/ryuu-play)** is set up for learning the current
+> **Archived (2027-01-01).** The owner has shelved this fork to focus on
+> other things. No further work is planned and the nightly build is off.
+> The code is kept as it was; to pick it up again, unarchive the repo.
+
+> **This fork (travtrego/ryuu-play)** was set up for learning the current
 > Standard format against the bot: modern Scarlet & Violet / Mega Evolution
 > decks, plus a learn mode (tutorial game, bot "Why?" notes, deck primers,
 > after-game recap). Start with [AGENTS.md](AGENTS.md) for the map,
